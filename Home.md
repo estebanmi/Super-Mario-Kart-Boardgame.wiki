@@ -2,6 +2,6 @@
 * Or download it by clicking here
 * Playtest video
 
-![](https://www.youtube.com/watch?v=kwmSnk4GRkk)
+[Video](https://www.youtube.com/watch?v=kwmSnk4GRkk)
 
 
