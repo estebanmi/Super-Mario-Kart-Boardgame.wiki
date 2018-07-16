@@ -1,0 +1,1 @@
+https://image.ibb.co/guSqRy/smkbg10.jpg
